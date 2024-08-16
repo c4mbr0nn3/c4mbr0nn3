@@ -7,7 +7,6 @@
 * 💾  My personal website is [francescozorzi.me](http://francescozorzi.me/).
 * ✉️  You can contact me at [redacted@example.invalid](mailto:redacted@example.invalid).
 
-
 ## Skills
 
 ### Languages

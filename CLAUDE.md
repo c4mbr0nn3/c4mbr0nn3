@@ -20,7 +20,7 @@ Lint rules defined in `.markdownlint.json`: inline HTML (`MD033`) and line lengt
 2. **Projects** — `github-readme-stats` repo pin cards for: SplitDuo, PodCats, digital-signature-poc, markdown-to-pdf
 3. **Skills** — split into: Primary Stack / Also worked with / DevOps & Infrastructure / Tools / OS — using `shields.io` badges
 4. **Stats** — GitHub stats card, top-langs card, streak card via `github-stats-extended.vercel.app` and `streak-stats.demolab.com`
-5. **Connect** — LinkedIn, website, resume, email as badge links
+5. **Connect** — contact note pointing to LinkedIn, plus LinkedIn, website, resume as badge links
 
 ## Repo pin card format
 

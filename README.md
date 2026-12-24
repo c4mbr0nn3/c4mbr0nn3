@@ -44,10 +44,10 @@ Software Engineer with 5+ years in .NET and modern web — financial services ba
 
 ## Connect
 
+For any contact, reach me on [LinkedIn](https://www.linkedin.com/in/francesco-zorzi/).
+
 [![LinkedIn](https://img.shields.io/badge/linkedin-francesco--zorzi-0891b2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francesco-zorzi/)
 
 [![Website](https://img.shields.io/badge/website-francescozorzi.me-0891b2?style=for-the-badge)](https://francescozorzi.me/)
 
 [![Resume](https://img.shields.io/badge/resume-francescozorzi.me-0891b2?style=for-the-badge)](https://resume.francescozorzi.me/)
-
-[![Email](https://img.shields.io/badge/email-redacted-0891b2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:redacted@example.invalid)
